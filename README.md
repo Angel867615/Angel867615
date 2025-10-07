@@ -10,9 +10,18 @@ School Email: angel.muniz01@utrgv.edu
 
 Personal Email: angelmuniz867@gmail.com
 
+
 **LinkedIn Profile:**
 
 www.linkedin.com/in/angel-muniz-6am867
+
+## Programming Languages ##
+
+HTML
+
+C++
+
+Javascript
 
 
 
